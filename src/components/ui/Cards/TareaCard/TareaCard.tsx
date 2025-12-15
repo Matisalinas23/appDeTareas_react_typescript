@@ -121,7 +121,9 @@ export const TareaCard: FC<ITareaCard> = ({ tarea }) => {
 
                 <div className={styles.enviarCard}>
                     <button onClick={handleEnviarTareaAlBacklog}>Enviar</button>
-                    <button style={{width:"50%", paddingLeft:"5%"}} onClick={handleUpdateEstadoTarea}>Iniciado<span className='material-symbols-outlined'>keyboard_double_arrow_right</span></button>
+                    <button style={{width:"50%", paddingLeft:"5%"}} onClick={handleUpdateEstadoTarea}>
+                        {tarea.estado === "Pendiente" ? "Inicida" : tarea.estado === "En proceso" ? "Completada" : "Pendiente"}
+                    <span className='material-symbols-outlined'>keyboard_double_arrow_right</span></button>
                 </div>
 
                 <div className={styles.cardActionIcons}>

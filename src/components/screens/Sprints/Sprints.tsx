@@ -25,11 +25,11 @@ return (
     <>
         <div className={styles.sprintsContainer}>
             <div className={styles.headerSprints}>
-                <h2 className={styles.headerTitle}>{sprintActivo?.nombre}</h2>
+                <h2 className={styles.headerTitle}>{sprintActivo?.nombre.toUpperCase()}</h2>
 
                 <div className={styles.crearTareaContainer}>
+                    <h3 style={{color:"#27446E", fontWeight:"600"}}>Tareas del sprint</h3>
                     <button onClick={handleOpenCrearTarea}>Crear Tarea<span className="material-symbols-outlined">add</span></button>
-                    <h2 style={{fontSize:"20px", color:"#27446E", fontWeight:"700"}}>Tareas del sprint</h2>
                 </div>
             </div>
 

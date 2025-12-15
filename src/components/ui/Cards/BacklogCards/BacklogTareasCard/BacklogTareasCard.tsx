@@ -20,8 +20,8 @@ export const BacklogTareasCard: FC<IBacklogTareasCard> = ({tarea,handleOpenModal
         <>
             <div className={styles.createTaskContainer}>
                 <div className={styles.taskInfo}>
-                    <h3>Titulo: {tarea.titulo}</h3>
-                    <h3>Descripcion: {tarea.descripcion}</h3>
+                    <h3>{tarea.titulo}</h3>
+                    <p>{tarea.descripcion}</p>
                 </div>
 
                 <div className={styles.taskOptions}>

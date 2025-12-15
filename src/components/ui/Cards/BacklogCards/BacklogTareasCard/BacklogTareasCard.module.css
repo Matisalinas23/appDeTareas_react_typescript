@@ -1,20 +1,19 @@
 /*CONTENEDOR PRINCIPAL*/
-
 .createTaskContainer {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 2%;
-
-    width: 94%;
+    width: 50%;
     background-color: #27446E;
     margin: 20px;
     padding: 0% 2% 0% 2%;
     box-sizing: border-box;
     box-shadow: 3px 7px 8px rgb(104, 104, 104);
     border-radius: 0.4rem;
-    height: 10vh;
+    height: 7rem;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2%;
 }
 
 .createTaskContainer button {
@@ -42,16 +41,23 @@
 /*PARTE IZQUIERDA - INFO VISUAL*/
 
 .taskInfo {
+    height: 80%;
     width: 68%;
     display: flex;
     flex-direction: column;
     gap: 12px;
     color: white;
 }
-
 .taskInfo h3{
-    font-size: 14px;
-    font-weight: 700;
+    font-size: 17px;
+    font-weight: 600;
+}
+.taskInfo p {
+    height: 2.9rem;
+    overflow: hidden;
+    
+    display: flex;
+    align-items: center;
 }
 
 

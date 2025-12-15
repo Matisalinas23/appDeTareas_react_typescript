@@ -1,5 +1,5 @@
-import { MainScreen } from "./components/screens/MainScreen/MainScreen"
 import { AppRoutes } from "./routes/AppRouter"
+import "./index.css"
 
 
 

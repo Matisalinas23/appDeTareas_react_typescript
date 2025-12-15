@@ -14,7 +14,8 @@
     background-color: #27446E;
     height: 40vh;
     width: 30vw;
-    padding: 1rem;
+    padding: 1rem 4rem;
+    box-sizing: border-box;
     border-radius: 0.4rem;
     color: white;
     z-index: 1;
@@ -33,6 +34,7 @@
 }
 .containerPopUp h1 {
     font-size: 28px;
+    font-weight: 600;
 }
 
 
@@ -40,25 +42,36 @@
 
 /*PARTE INTERMEDIA - INFORMACION VISUAL*/
 
-.containerTitulos {
-    width: 80%;
-
+.description {
+    width: 100%;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    
+    gap: 1rem;
 }
-.divisorContainerTitulos {
-    width: 48%;
-    max-width: 100%;
-}
-.divisorContainerTitulos p {
-    font-size: medium;
-}
-.divisorContainerTitulos h3 {
+.description h2 {
+    font-weight: 400;
     font-size: large;
+}
+.description p {
+    width: 100%;
+    height: 5.2rem;
+    background-color: #446086;
+    border-radius: 0.6rem;
+    padding: 0.5rem 1rem;
+    font-weight: 300;
+    font-size: medium;
+    flex: 1 1 0%;
+}
+
+.info {
+    width: 100%;
+}
+.info p {
+    font-size: medium;
+    font-weight: 200;
+}
+.info h2 {
+    font-size: large;
+    font-weight: 400;
     margin-right: auto;
 }
 

@@ -1,21 +1,17 @@
 /* CONTENEDOR PRINCIPAL DE SPRINTS */
 
 .sprintsContainer {
-    height: 80vh;
-    max-height: 80vh;
-    max-width: 60vw;
-    padding: 20px 50px 30px 50px;
+    height: 94vh;
+    width: 73%;
+    padding: 1rem 4rem;
     box-sizing: border-box;
     background-color: #F8FAFF;
-    border-radius: 20px;
     position: relative;
-    left: 58%;
-    transform: translate(-50%,15%);
 
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 5%;
+    gap: 1rem;
 }
 
 
@@ -24,20 +20,23 @@
 /* HEADER DE LA PANTALLA SPRINTS */
 
 .headerSprints {
+    border-bottom: 1px solid #27456e9f;
+    padding-bottom: 1rem;
     height: 10%;
     max-height: 10%;
     width: 100%;
 
     display: flex;
-    flex-direction: column;
     align-items: center;
     gap: 5%;
 }
 
 .headerTitle {
-    font-size: 26px;
     color: #27446E;
-    font-weight: 800;
+    font-weight: 700;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .crearTareaContainer {
@@ -45,7 +44,6 @@
 
     width: 100%;
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: 2vw;
 }
@@ -74,20 +72,20 @@
     height: 85%;
     max-height: 85%;
     width: 100%;
-    padding: 0% 5% 0% 5%;
+    padding-top: 1rem;
     box-sizing: border-box;
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     justify-content: center;
-    gap: 4%;
+    gap: 6rem;
 }
 
 .column {
     max-width: 100%;
     max-width: 100%;
     overflow: hidden;
-    background-color: #27446E;
+    background-color: #27456e;
     color: rgb(238, 238, 238);
     border-radius: 16px;
 }

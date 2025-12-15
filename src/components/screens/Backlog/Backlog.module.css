@@ -1,19 +1,13 @@
 /* CONTENEDOR DE TODO EL BACKLOG */
 
 .containerMain {
-    width: 60vw;
-    height: 80vh;
-    padding: 30px 50px 30px 50px;
-    box-sizing: border-box;
+    width: 80%;
+    height: 100%;
     background-color: #F8FAFF;
-    border-radius: 20px;
-    position: relative;
-    left: 58%;
-    transform: translate(-50%,15%);
 
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    align-items: center;
 }
 
 
@@ -22,37 +16,30 @@
 /* CABECERA DEL BACKLOG */
 
 .headerBacklog {
-    width: 100%;
+    width: 92%;
+    border-bottom: 1px solid #27456e80;
     color: #27446E;
+    padding: 2rem 0rem;
+
 
     display: flex;
     flex-direction: column;
-    gap: 8px;
-}
-
-.headerBacklog h2 {
-    font-size: 28px;
-    font-weight: 700;
-}
-
-.headerBacklog h3 {
-    font-size: 18px;
-    font-weight: 700;
+    align-items: center;
+    gap: 1rem;
 }
 
 .createTaskContainer {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 2vw;
+    gap: 2rem;
 }
 
 .createTaskContainer button {
-    border-radius: 20px;
-    height: 46px;
-    width: 124px;
-    font-weight: 700;
-    font-size: 12px;
+    border-radius: 12px;
+    padding: 0.5rem 0.5rem;
+    font-weight: 500;
+    font-size: 14px;
     color: rgb(238, 238, 238);
     border-style: none;
     background-color: #27446E;
@@ -78,22 +65,12 @@
 /* CUERPO DEL BACKLOG */
 
 .backlogBody {
-    display: flex;
-}
-
-.taskContainer {
-    background-color: #27446E;
-    color: rgb(238, 238, 238);
     width: 100%;
-    height: 8vh;
-    padding: 0px 20px 0px 20px;
-    border-radius: 20px;
-    box-shadow: 5px 5px 15px rgb(99, 99, 99);
+    height: 100%;
 
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     align-items: center;
+    justify-content: center;
 }
 
 .taskInfo {

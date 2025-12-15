@@ -13,26 +13,18 @@ import Swal from "sweetalert2"
 
 
 export const Backlog = () => {
+  const [openModalCrearTarea, setOpenModalCrearTarea] = useState(false)
+  const [isOpenEnviarTarea, setIsOpenEnviarTarea] = useState(false)
   
   const {getTareas,tareas,deleteTarea } = useTareas()
-
-  const setTareaActiva = tareaStore((state) => state.setTareaActiva)
-
-  const tareaActiva = tareaStore((state) => state.tareaActiva)
-
-  const setSprintActivo = sprintStore((state) => state.setSprintActivo)
-
-  const sprintActivo = sprintStore((state) => state.sprintActivo)
-
   const {putSprint} = useSprints()
+
+  const {setTareaActiva, tareaActiva} = tareaStore(state => state)
+  const {setSprintActivo, sprintActivo} = sprintStore(state => state)
 
   useEffect(()=>{
     getTareas()
   },[])
-  
-  const [openModalCrearTarea, setOpenModalCrearTarea] = useState(false)
-
-  const [isOpenEnviarTarea, setIsOpenEnviarTarea] = useState(false)
 
   const handleOpenModalCrearTarea = () =>{
     setOpenModalCrearTarea(true)
@@ -83,9 +75,9 @@ export const Backlog = () => {
     <>
       <div className={styles.containerMain}>
         <div className={styles.headerBacklog}>
-          <h2>Backlog</h2>
+          <h2 style={{fontWeight: "700", width: "100%", textAlign: "center"}}>BACKLOG</h2>
           <div className={styles.createTaskContainer}>
-            <h3>Tareas en el backlog</h3>
+            <h3 style={{fontWeight: "500"}}>Tareas en el backlog</h3>
             <div className={styles.containerButton}>
               <button onClick={handleOpenModalCrearTarea}>Crear Tarea <span className="material-symbols-outlined">add</span></button>
             </div>
@@ -93,11 +85,17 @@ export const Backlog = () => {
         </div>
 
         <div className={styles.backlogBody}>
-          <div>
-            {
-              tareas.length > 0 ? tareas.map((el)=><BacklogTareasCard key={el.id} tarea={el} handleOpenModalEditar={handleOpenModalEditarTarea} handleEliminarTarea={handleEliminarTarea} handleOpenModalEnviarTarea={handleOpenEnviarTarea}/>): <p>No hay tareas</p>
+            {tareas.length > 0
+              ? tareas.map((el)=>
+                <BacklogTareasCard
+                  key={el.id} tarea={el}
+                  handleOpenModalEditar={handleOpenModalEditarTarea}
+                  handleEliminarTarea={handleEliminarTarea}
+                  handleOpenModalEnviarTarea={handleOpenEnviarTarea}
+                />
+              )
+              : <p>No hay tareas</p>
             }
-          </div>
         </div>
       </div>
     {openModalCrearTarea ? <ModalCrearTarea handleCloseModalCrearTarea= {handleCloseModalCrearTarea} /> : <p></p>}

@@ -10,22 +10,15 @@ export const ModalVerTarea: FC<IModalVerTarea> = ({tarea, setOpenModalVerTarea})
     return ReactDOM.createPortal(
         <div className={styles.containerModalVerTarea}>
             <div className={styles.containerPopUp}>
-                <div>
+                <div style={{width:"100%", textAlign:"center", paddingBottom:"1rem", borderBottom:"1px solid white"}}>
                     <h1>{tarea.titulo}</h1>
                 </div>
-                <div className={styles.containerTitulos}>
-                    <div className={styles.divisorContainerTitulos}>
-                        <h3>Descripcion:</h3>
-                        <p> {tarea.descripcion}</p>
-                    </div>
-                    <div className={styles.divisorContainerTitulos}>
-                        <h3>Fecha Limite: </h3>
-                        <p>{tarea.fechaLimite}</p>
-                    </div>
-                    <div className={styles.divisorContainerTitulos}>
-                        <h3>Estado: </h3>
-                        <p>{tarea.estado}</p>
-                    </div>
+                <div className={styles.description}>
+                    <p> {tarea.descripcion}</p>
+                </div>
+                <div className={styles.info} style={{ display: "flex" }}>
+                    <h2>Fecha Limite: <p>{tarea.fechaLimite}</p></h2>
+                    <h2>Estado: <p>{tarea.estado}</p></h2>
                 </div>
                 <div className={styles.containerButtons}>
                     <button onClick={() => setOpenModalVerTarea(false)}>Cerrar</button>

@@ -1,16 +1,14 @@
 .mainContainer {
-    height: 100vh;
-    width: 100vw;
+    height: 94vh;
     background-color: #D3DCEF;
-    position: absolute;
 
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
 }
 
 .headerContainer {
     width: 100%;
-    height: 60px;
+    height: 6vh;
     background-color: #27446E;
     color: white;
 
@@ -18,6 +16,9 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+.headerContainer h2 {
+    font-weight: 300;
 }
 
 .mainContainerBlur {
@@ -33,12 +34,10 @@
 
 .containerSidebar {
     height: 80vh;
-    width: 20vw;
+    width: 27%;
     background-color: transparent;
-    position: relative;
-    left: 9%;
-    top: 6%;
-
+    padding-top: 2rem;
+    
     display: flex;
     flex-direction: column;
     align-items: center;

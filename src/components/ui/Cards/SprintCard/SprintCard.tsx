@@ -25,9 +25,11 @@ export const SprintCard: FC<IPropsSprintCard> = ({ sprint, handleEditar, handleE
   return (
     <>
       <div className={styles.containerMain} onClick={() => handleGoToSprint(sprint)}>
-        <h2>{sprint.nombre}</h2>
-        <p>{sprint.fechaInicio}</p>
-        <p>{sprint.fechaCierre}</p>
+        <div className={styles.cardInfo}>
+          <h2>{sprint.nombre}</h2>
+          <p>{sprint.fechaInicio}</p>
+          <p>{sprint.fechaCierre}</p>
+        </div>
 
         <div className={styles.containerIcons}>
             <span className="material-symbols-outlined" onClick={handleOpenVerSprint}>visibility</span>

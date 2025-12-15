@@ -2,8 +2,7 @@
 
 .containerMain {
     border-radius: 20px;
-    height: 16vh;
-    width: 14vw;
+    width: 18rem;
     background-color: #27446E;
     color: rgb(238, 238, 238);
     padding: 20px 20px 20px 20px;
@@ -12,9 +11,8 @@
 
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 8px;
+    align-items: center;
+    gap: 1.5rem;
 }
 .containerMain:hover {
     cursor: pointer;
@@ -27,23 +25,28 @@
 
 
 /*CONTENIDO DE LA TARJETA*/
-
-.containerMain h2 {
-    font-size: 18px;
+.cardInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
 }
-
-.containerMain p {
+.cardInfo h2 {
+    font-weight: 500;
+    font-size: 20px;
+}
+.cardInfo p {
+    font-weight: 200;
     font-size: 14px;
 }
 
 .containerIcons {
     margin-top: 4px;
-    width: 100%;
+    width: 50%;
 
     display: flex;
     flex-direction: row;
-    justify-content: flex-end;
-    gap: 8px;
+    justify-content: space-between;
+
 }
 
 .containerIcons span {

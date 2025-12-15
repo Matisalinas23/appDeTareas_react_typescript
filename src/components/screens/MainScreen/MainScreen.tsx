@@ -54,38 +54,41 @@ export const MainScreen = () => {
   }
   return (
     <>
-      <div className={styles.mainContainer}>
         <div className={styles.headerContainer}>
-          <h2>Aplicacion de tareas</h2>
+          <h2>APP DE TAREAS</h2>
         </div>
 
-        <div className={styles.containerSidebar}>
+        <div className={styles.mainContainer}>
+          <div className={styles.containerSidebar}>
             <button
               onClick={handleGoToBacklog}
-              style={isBacklog ? { backgroundColor: "#27446E", color: "white" } : {}}
+              style={isBacklog ? { backgroundColor: "#27446E", color: "white", fontWeight: "600" } : {}}
             >
-              Backlog
+              BACKLOG
             </button>
 
             <h2 className={styles.listaSprintsTitle}>Lista Sprints</h2>
 
             {sprints.length > 0
               ? sprints.map((sprint) =>
-                <SprintCard key={sprint.id} sprint={sprint} handleEditar={handleOpenModalEditar} handleEliminar={handleEliminarSprint} handleGoToSprint={handleGoToSprint} />
+                <SprintCard
+                  key={sprint.id} sprint={sprint}
+                  handleEditar={handleOpenModalEditar}
+                  handleEliminar={handleEliminarSprint}
+                  handleGoToSprint={handleGoToSprint}
+                />
               )
               : <p>No hay sprints creados</p>
             }
 
             <div className={styles.addSprint}>
-              <span className="material-symbols-outlined"
-                onClick={handleOpenModalCrear}>add</span>
+              <span className="material-symbols-outlined" onClick={handleOpenModalCrear}>add</span>
             </div>
           </div>
-      </div>
 
-      {isOpenModal ? <ModalCrearSprint handleCloseModal={handleCloseModalCrear} /> : null}
-
-      <Outlet/>
+          <Outlet />
+          {isOpenModal ? <ModalCrearSprint handleCloseModal={handleCloseModalCrear} /> : null}
+        </div>
     </>
   )
 }
